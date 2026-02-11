@@ -34,5 +34,5 @@ Stimulus.register("search-movies", SearchMoviesController);
 // C - Controllers -> define the HTML we need / surround all of the HTML that we need
 // A - Actions.    -> replace the eventListener
 // T - Targets.    -> replace the querySelector
-
+// -----------
 // V - Value       -> pass data into the controller
